@@ -5,6 +5,8 @@ DOCX documentation. It combines LangChain, Groq, Sentence Transformers, and Chro
 for retrieval-augmented answers, and SQLite for document metadata and chat history.
 It also includes separate Python code explanation and traceback debugging tools.
 
+**Local app:** <http://127.0.0.1:5000/> (available only while the app is running on your computer)
+
 ## Features
 
 - Upload, browse, deduplicate, and remove PDF, TXT, and DOCX documentation.
