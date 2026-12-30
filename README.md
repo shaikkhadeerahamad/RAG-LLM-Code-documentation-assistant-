@@ -7,6 +7,23 @@ It also includes separate Python code explanation and traceback debugging tools.
 
 **Local app:** <http://127.0.0.1:5000/> (available only while the app is running on your computer)
 
+## Deploy a public demo on Render
+
+1. Start from [Render's deploy flow](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fshaikkhadeerahamad%2FRAG-LLM-Code-documentation-assistant-)
+   or choose **New +** > **Blueprint** in the [Render dashboard](https://dashboard.render.com/)
+   and connect this GitHub repository.
+2. Render reads `render.yaml` and asks for `GROQ_API_KEY`. Enter the key as a
+   Render secret; do not commit it to this repository. Render generates `SECRET_KEY`.
+3. After the deploy succeeds, open the `onrender.com` URL shown for the service.
+   That service URL is the public live demo link.
+
+This demo has no login: anyone with its URL can use the shared app, including its
+Groq API key quota, uploaded documents, and conversations. Do not upload private
+documents. The free service has ephemeral storage, so uploaded files, vector data,
+and conversations can be lost when the service restarts or redeploys. Its resources
+may also be insufficient to load the local embedding model; use a larger plan if
+embedding or document uploads fail.
+
 ## Features
 
 - Upload, browse, deduplicate, and remove PDF, TXT, and DOCX documentation.
