@@ -7,6 +7,8 @@ It also includes separate Python code explanation and traceback debugging tools.
 
 **Local app:** <http://127.0.0.1:5000/> (available only while the app is running on your computer)
 
+**Live demo:** <https://rag-llm-code-documentation-assistant.onrender.com>
+
 ## Deploy a public demo on Render
 
 1. Start from [Render's deploy flow](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fshaikkhadeerahamad%2FRAG-LLM-Code-documentation-assistant-)
