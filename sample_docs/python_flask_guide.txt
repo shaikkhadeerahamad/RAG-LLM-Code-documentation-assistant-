@@ -1,0 +1,40 @@
+Python and Flask Quick Reference
+
+Python functions
+Define a function with def, followed by its name, parentheses, and a colon. Indented
+statements form the function body. A return statement sends a value back to the caller.
+Parameters are names in the function definition; arguments are the values passed when
+the function is called.
+
+Example:
+def greet(name):
+    return f"Hello, {name}!"
+
+Flask routes
+A Flask application maps URLs to Python functions using route decorators. The view
+function handles a request and returns a response. Use app = Flask(__name__) to create
+the application. A route can accept HTTP methods such as GET or POST.
+
+Example:
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.get("/")
+def home():
+    return "Welcome"
+
+JSON requests
+For a JSON request, use request.get_json() to read the request body. Return dictionaries
+with jsonify() so Flask serializes them as JSON. Validate untrusted input before using it.
+
+Errors
+TypeError often means an operation received a value of an incompatible type. KeyError
+means a mapping does not contain the requested key. NameError means a variable name is
+not defined in the current scope. Read the final line of a traceback for the exception
+type and message, then inspect the preceding frames to find the line that raised it.
+
+Debugging steps
+Read the exception type and message. Find the last application frame in the traceback.
+Inspect the values and types on that line. Create a minimal reproducible example, make
+one correction at a time, and add a test for the expected behavior.
